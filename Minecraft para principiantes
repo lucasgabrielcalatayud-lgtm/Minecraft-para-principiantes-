@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft para Principiantes</title>
+</head>
+<body>
+  <h1>Minecraft para Principiantes</h1>
+  <p>¡Aprende lo básico para sobrevivir y construir tu mundo!</p>
+
+  <h2>Consejos Iniciales</h2>
+  <ul>
+    <li>Recoge madera al empezar.</li>
+    <li>Haz herramientas básicas como pico y hacha.</li>
+    <li>Construye un refugio antes de la primera noche.</li>
+  </ul>
+</body>
+</html>
